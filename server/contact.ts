@@ -5,7 +5,7 @@ import {
   sendContactEmail,
   validateContactPayload,
   type ContactPayload,
-} from "../shared/contact";
+} from "../shared/contact.js";
 
 export async function processContactRequest(method: string | undefined, body: ContactPayload, headers: IncomingHttpHeaders) {
   if (method !== "POST") return { status: 405, body: { ok: false, error: "Method not allowed." } };
