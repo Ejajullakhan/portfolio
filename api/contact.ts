@@ -1,4 +1,4 @@
-import { processContactRequest } from "../server/contact";
+import { processContactRequest } from "../server/contact.js";
 
 type VercelRequest = {
   method?: string;
